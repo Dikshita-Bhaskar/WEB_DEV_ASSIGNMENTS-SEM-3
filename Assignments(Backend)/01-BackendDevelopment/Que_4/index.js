@@ -1,0 +1,10 @@
+const fs = require("fs");
+fs.writeFileSync("demo.txt", "AAA");
+let data = fs.readFileSync("demo.txt", "utf-8");
+console.log(data);
+fs.writeFileSync("demo.txt", "BBB");
+data = fs.readFileSync("demo.txt", "utf-8");
+console.log(data);
+fs.appendFileSync("demo.txt", "CCC");
+data = fs.readFileSync("demo.txt", "utf-8");
+console.log(data);

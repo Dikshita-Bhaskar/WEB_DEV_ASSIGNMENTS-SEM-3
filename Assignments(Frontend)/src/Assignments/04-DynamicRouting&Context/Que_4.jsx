@@ -2,7 +2,7 @@
 
 import React from "react";
 
-function Child(props) {
+function Child(props){
   return (
     <div>
       <h2>{props.message}</h2>
@@ -10,7 +10,7 @@ function Child(props) {
   );
 }
 
-function Middle(props) {
+function Middle(props){
   return (
     <div>
       <Child message={props.message} />

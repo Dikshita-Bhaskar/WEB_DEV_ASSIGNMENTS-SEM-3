@@ -2,10 +2,10 @@
 
 import React, { memo, useCallback, useState } from "react";
 
-const Child = memo(function Child({ handleClick }) {
+const Child = memo(function Child({ handleClick }){
     console.log("Child rendered");
 
-    return (
+    return(
         <div>
             <button onClick={handleClick}>Click Child</button>
         </div>

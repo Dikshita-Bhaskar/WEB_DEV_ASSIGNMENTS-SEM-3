@@ -5,7 +5,6 @@ import React, { useMemo, useState } from "react";
 function Que_2() {
     const [search, setSearch] = useState("");
     const [count, setCount] = useState(0);
-
     const names = ["Rahul","Priya","Aman","Sneha","Riya","Arjun"];
 
     const filteredNames = useMemo(() => {

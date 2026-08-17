@@ -8,7 +8,7 @@ function Que_5() {
         localStorage.getItem("text") || ""
     );
 
-    function handleChange(e) {
+    function handleChange(e){
         setText(e.target.value);
         localStorage.setItem("text", e.target.value);
     }

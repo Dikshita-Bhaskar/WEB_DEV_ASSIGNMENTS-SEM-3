@@ -4,7 +4,7 @@ import React, { createContext, useContext } from "react";
 
 const MessageContext = createContext();
 
-function Child() {
+function Child(){
   const message = useContext(MessageContext);
 
   return (
@@ -14,7 +14,7 @@ function Child() {
   );
 }
 
-function Middle() {
+function Middle(){
   return (
     <div>
       <Child />

@@ -4,20 +4,20 @@ import React from "react";
 import { BrowserRouter, Routes, Route, useParams } from "react-router-dom";
 
 const products = [
-  { id: 1, name: "Laptop", price: 50000 },
-  { id: 2, name: "Phone", price: 30000 },
-  { id: 3, name: "Headphones", price: 2000 },
-  { id: 4, name: "Keyboard", price: 1500 }
+  {id:1, name:"Laptop", price: 50000},
+  {id:2, name:"Phone", price: 30000},
+  {id:3, name:"Headphones", price: 2000},
+  {id:4, name:"Keyboard", price: 1500}
 ];
 
-function ProductDetails() {
-  const { id } = useParams();
+function ProductDetails(){
+  const {id} = useParams();
   const product = products.find((product) => product.id == id);
-  if (!product) {
+  if(!product){
     return <h2>Product not found</h2>;
   }
   
-  return (
+  return(
     <div>
       <h2>Product Details</h2>
       <p>Name: {product.name}</p>
@@ -26,8 +26,8 @@ function ProductDetails() {
   );
 }
 
-function Que_2() {
-  return (
+function Que_2(){
+  return(
     <BrowserRouter>
       <Routes>
         <Route path="/p/:id" element={<ProductDetails />} />

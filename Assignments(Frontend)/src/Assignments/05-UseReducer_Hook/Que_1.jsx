@@ -2,11 +2,11 @@
 
 import React, { useReducer } from "react";
 
-function reducer(state, action) {
-    if (action.type === "increase") {
+function reducer(state, action){
+    if(action.type === "increase"){
         return state + 1;
     }
-    if (action.type === "decrease") {
+    if(action.type === "decrease"){
         if (state === 1) {
         return state;
         }
